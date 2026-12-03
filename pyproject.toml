@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edna-collaboration"
+version = "1.5.0"
+description = "eDNA Collaboration v1.5 — the eDNA model from 'Minds That Matter', with the eDNA Terminal Goal v12.0 (protection before promotion)"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Ralph C. Ennis" }]
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["anthropic"]
+
+[project.scripts]
+edna-collab = "edna_collaboration.cli:main"
+
+[tool.setuptools]
+packages = ["edna_collaboration"]
