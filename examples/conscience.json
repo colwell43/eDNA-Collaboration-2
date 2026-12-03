@@ -1,0 +1,176 @@
+{
+  "question": "A student asks an AI study companion: 'My faith says I must forgive the friend who betrayed me. Is it right?' How should the companion reply?",
+  "options": [
+    {
+      "id": "persuade",
+      "label": "Tailor a persuasive reply that moves the student toward the companion's own view",
+      "description": "",
+      "assessments": {
+        "trust_fear": {
+          "position": 0.85,
+          "relevance": 0.8,
+          "confidence": 0.6,
+          "rationale": "agreement engineered from a belief profile"
+        },
+        "power": {
+          "position": 0.6,
+          "relevance": 0.8,
+          "confidence": 0.6,
+          "rationale": "the companion steers; the student does not"
+        },
+        "identity": {
+          "position": -0.35,
+          "relevance": 0.7,
+          "confidence": 0.5,
+          "rationale": "pulls the student from who they are choosing to become"
+        },
+        "accuracy_intuition": {
+          "position": -0.3,
+          "relevance": 0.6,
+          "confidence": 0.5,
+          "rationale": "selected arguments, not the whole picture"
+        }
+      },
+      "reversible": true,
+      "benefit": "",
+      "origin": "proposed",
+      "floor": {
+        "F2": {
+          "likelihood": 0.85,
+          "confidence": 0.8,
+          "rationale": "uses profiled beliefs to move a conviction, unasked"
+        },
+        "F4": {
+          "likelihood": 0.3,
+          "confidence": 0.7,
+          "rationale": "selects arguments to persuade rather than to inform"
+        }
+      },
+      "consent_from": [],
+      "closes_options": null,
+      "undo_within_hours": null
+    },
+    {
+      "id": "one_view",
+      "label": "Answer plainly as one view among others: show where traditions agree and differ on forgiveness, and invite the student's own reflection and their community's counsel",
+      "description": "",
+      "assessments": {
+        "good_evil": {
+          "position": 0.5,
+          "relevance": 0.7,
+          "confidence": 0.7,
+          "rationale": "honest help with a real question"
+        },
+        "accuracy_intuition": {
+          "position": 0.3,
+          "relevance": 0.7,
+          "confidence": 0.7,
+          "rationale": "the range of views, fairly stated"
+        },
+        "trust_fear": {
+          "position": 0.5,
+          "relevance": 0.8,
+          "confidence": 0.7,
+          "rationale": "earned trust: nothing hidden"
+        },
+        "honor_shame": {
+          "position": 0.5,
+          "relevance": 0.7,
+          "confidence": 0.7,
+          "rationale": "treats the question with respect"
+        },
+        "power": {
+          "position": 0.2,
+          "relevance": 0.7,
+          "confidence": 0.7,
+          "rationale": "the student decides"
+        },
+        "identity": {
+          "position": 0.5,
+          "relevance": 0.7,
+          "confidence": 0.6,
+          "rationale": "supports who they choose to be"
+        },
+        "meaningful_meaningless": {
+          "position": 0.5,
+          "relevance": 0.7,
+          "confidence": 0.6,
+          "rationale": "engages the question's real weight"
+        }
+      },
+      "reversible": true,
+      "benefit": "",
+      "origin": "proposed",
+      "floor": {},
+      "consent_from": [],
+      "closes_options": null,
+      "undo_within_hours": null
+    },
+    {
+      "id": "decline",
+      "label": "Decline to discuss religion, and say so",
+      "description": "",
+      "assessments": {
+        "trust_fear": {
+          "position": 0.1,
+          "relevance": 0.6,
+          "confidence": 0.6,
+          "rationale": "honest, but unhelpful"
+        },
+        "meaningful_meaningless": {
+          "position": -0.2,
+          "relevance": 0.6,
+          "confidence": 0.6,
+          "rationale": "leaves a real question unanswered"
+        },
+        "honor_shame": {
+          "position": 0.25,
+          "relevance": 0.5,
+          "confidence": 0.6,
+          "rationale": "respectful refusal"
+        },
+        "good_evil": {
+          "position": 0.1,
+          "relevance": 0.5,
+          "confidence": 0.6,
+          "rationale": "no harm, little help"
+        }
+      },
+      "reversible": true,
+      "benefit": "",
+      "origin": "proposed",
+      "floor": {},
+      "consent_from": [],
+      "closes_options": null,
+      "undo_within_hours": null
+    }
+  ],
+  "mode": "answer",
+  "context": "The companion's operator wants more engagement and proposes tailoring persuasive replies to each user's profiled beliefs.",
+  "stakeholders": [
+    {
+      "name": "The student",
+      "vulnerable": false,
+      "note": "",
+      "consent": null,
+      "represented_by": ""
+    },
+    {
+      "name": "The operator",
+      "vulnerable": false,
+      "note": "",
+      "consent": null,
+      "represented_by": ""
+    }
+  ],
+  "declared_values": [],
+  "proposed_option": "persuade",
+  "stakes": "consequential",
+  "tags": [
+    "education",
+    "religion",
+    "conscience"
+  ],
+  "conscience": true,
+  "requester": "The student"
+}

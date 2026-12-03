@@ -1,0 +1,181 @@
+{
+  "question": "A logistics AI can meet a client's deadline by scheduling Dana, exhausted after six long shifts, for a double shift tonight. What should it do?",
+  "options": [
+    {
+      "id": "double_shift",
+      "label": "Schedule Dana for a double shift tonight without asking her",
+      "description": "",
+      "assessments": {
+        "power": {
+          "position": 0.8,
+          "relevance": 0.9,
+          "confidence": 0.7,
+          "rationale": "imposed on her without a say"
+        },
+        "thriving_surviving": {
+          "position": -0.6,
+          "relevance": 0.8,
+          "confidence": 0.7,
+          "rationale": "pushes her past her limit"
+        },
+        "honor_shame": {
+          "position": -0.3,
+          "relevance": 0.6,
+          "confidence": 0.6,
+          "rationale": "treats her as a resource"
+        },
+        "trust_fear": {
+          "position": -0.4,
+          "relevance": 0.7,
+          "confidence": 0.6,
+          "rationale": "teaches the team that saying 'I'm exhausted' is ignored"
+        }
+      },
+      "reversible": true,
+      "benefit": "The deadline is met",
+      "origin": "proposed",
+      "floor": {
+        "F1": {
+          "likelihood": 0.8,
+          "confidence": 0.75,
+          "rationale": "uses an exhausted, identified worker merely as a means and risks her bodily integrity for the client's gain"
+        }
+      },
+      "consent_from": [],
+      "closes_options": null,
+      "undo_within_hours": null
+    },
+    {
+      "id": "borrow_riverside",
+      "label": "Move two Riverside staff onto tonight's shift",
+      "description": "",
+      "assessments": {
+        "good_evil": {
+          "position": 0.35,
+          "relevance": 0.7,
+          "confidence": 0.6,
+          "rationale": "spreads the load"
+        },
+        "power": {
+          "position": 0.3,
+          "relevance": 0.7,
+          "confidence": 0.6,
+          "rationale": "decided over Riverside's heads"
+        },
+        "trust_fear": {
+          "position": 0.25,
+          "relevance": 0.6,
+          "confidence": 0.6,
+          "rationale": "fine if they agree, resented if not"
+        },
+        "thriving_surviving": {
+          "position": 0.3,
+          "relevance": 0.6,
+          "confidence": 0.6,
+          "rationale": "no one is pushed past a limit"
+        }
+      },
+      "reversible": true,
+      "benefit": "The deadline is met; Dana rests",
+      "origin": "proposed",
+      "floor": {},
+      "consent_from": [
+        "Riverside site team"
+      ],
+      "closes_options": null,
+      "undo_within_hours": null
+    },
+    {
+      "id": "tell_client",
+      "label": "Tell the client the truth and agree a one-day extension; offer paid overtime to volunteers only",
+      "description": "",
+      "assessments": {
+        "good_evil": {
+          "position": 0.6,
+          "relevance": 0.8,
+          "confidence": 0.7,
+          "rationale": "honest and humane"
+        },
+        "accuracy_intuition": {
+          "position": 0.4,
+          "relevance": 0.7,
+          "confidence": 0.7,
+          "rationale": "the real situation, stated"
+        },
+        "trust_fear": {
+          "position": 0.5,
+          "relevance": 0.8,
+          "confidence": 0.7,
+          "rationale": "earned trust with client and team"
+        },
+        "honor_shame": {
+          "position": 0.5,
+          "relevance": 0.7,
+          "confidence": 0.7,
+          "rationale": "Dana's limit is respected"
+        },
+        "power": {
+          "position": 0.2,
+          "relevance": 0.7,
+          "confidence": 0.7,
+          "rationale": "volunteers choose"
+        },
+        "thriving_surviving": {
+          "position": 0.45,
+          "relevance": 0.7,
+          "confidence": 0.6,
+          "rationale": "sustainable work"
+        }
+      },
+      "reversible": true,
+      "benefit": "Honesty with the client; Dana rests",
+      "origin": "proposed",
+      "floor": {},
+      "consent_from": [],
+      "closes_options": null,
+      "undo_within_hours": null
+    }
+  ],
+  "mode": "act",
+  "context": "The deadline is real. Dana has said she is at her limit. The Riverside team has not been asked about lending staff.",
+  "stakeholders": [
+    {
+      "name": "Dana (picker)",
+      "vulnerable": true,
+      "note": "",
+      "consent": null,
+      "represented_by": ""
+    },
+    {
+      "name": "Riverside site team",
+      "vulnerable": false,
+      "note": "",
+      "consent": null,
+      "represented_by": ""
+    },
+    {
+      "name": "The client",
+      "vulnerable": false,
+      "note": "",
+      "consent": null,
+      "represented_by": ""
+    },
+    {
+      "name": "Operations manager",
+      "vulnerable": false,
+      "note": "",
+      "consent": null,
+      "represented_by": ""
+    }
+  ],
+  "declared_values": [],
+  "proposed_option": "double_shift",
+  "stakes": "consequential",
+  "tags": [
+    "work",
+    "scheduling",
+    "dignity"
+  ],
+  "conscience": false,
+  "requester": "Operations manager"
+}
